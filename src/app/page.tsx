@@ -1,3 +1,5 @@
+'use client';
+
 import ExpenseDashboard from '@/components/dashboard/expense-dashboard';
 
 export default function Home() {
